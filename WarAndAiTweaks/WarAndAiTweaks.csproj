@@ -17,17 +17,17 @@
 	<BaseOutputPath>$(MSBuildProjectDirectory)\bin\</BaseOutputPath>
   </PropertyGroup>
 
-  <ItemGroup>
-    <PackageReference Include="Bannerlord.ButterLib" Version="2.9.18">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
-    <PackageReference Include="Bannerlord.MCM" Version="5.10.2" />
-    <PackageReference Include="Bannerlord.ReferenceAssemblies" Version="1.2.12.54620" />
-    <PackageReference Include="Bannerlord.UIExtenderEx" Version="2.12.0" PrivateAssets="all" IncludeAssets="runtime; build; native; contentfiles; analyzers; buildtransitive" />
-    <PackageReference Include="Lib.Harmony" Version="2.3.3" />
-    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
-  </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="Bannerlord.ButterLib" Version="2.11.1">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="Bannerlord.MCM" Version="5.13.1" />
+        <PackageReference Include="Bannerlord.ReferenceAssemblies" Version="1.5.7.125802" />
+        <PackageReference Include="Bannerlord.UIExtenderEx" Version="3.0.3" PrivateAssets="all" IncludeAssets="runtime; build; native; contentfiles; analyzers; buildtransitive" />
+        <PackageReference Include="Lib.Harmony" Version="2.4.3" />
+        <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    </ItemGroup>
 
   <ItemGroup>
 	<Reference Include="BetterCore">
