@@ -1,31 +1,45 @@
 <Module>
-	<Name value="WarAndAiTweaks"/>
-	<Id value="WarAndAiTweaks"/>
-	<Version value="d0.0.0"/>
-	<SingleplayerModule value="true"/>
-	<MultiplayerModule value="false"/>
-	<Url value="https://www.nexusmods.com/mountandblade2bannerlord/users/19304654?tab=user+files"/>
-	<DependedModules>
-		<DependedModule Id="Bannerlord.Harmony" DependentVersion="v1.0.0"/>
-		<DependedModule Id="Bannerlord.MBOptionScreen" DependentVersion="v1.0.0"/>
-		<DependedModule Id="Native" DependentVersion="v1.0.0"/>
-		<DependedModule Id="SandBoxCore" DependentVersion="v1.0.0"/>
-		<DependedModule Id="Sandbox" DependentVersion="v1.0.0"/>
-		<DependedModule Id="StoryMode" DependentVersion="v1.0.0"/>
-		<DependedModule Id="CustomBattle" DependentVersion="v1.0.0"/>
-		<DependedModule Id="BetterCore" DependentVersion="v1.0.0"/>
-	</DependedModules>
-	<SubModules>
-		<SubModule>
-			<Name value="WarAndAiTweaks"/>
-			<DLLName value="WarAndAiTweaks.dll"/>
-			<SubModuleClassType value="WarAndAiTweaks.WarAndAiTweaks"/>
-			<Tags>
-				<Tag key="DedicatedServerType" value="none"/>
-				<Tag key="IsNoRenderModeElement" value="false"/>
-			</Tags>
-		</SubModule>
-	</SubModules>
-	<Xmls>
-	</Xmls>
+    <Name value="WarAndAiTweaks"/>
+    <Id value="WarAndAiTweaks"/>
+    <Version value="d0.0.0"/>
+    <SingleplayerModule value="true"/>
+    <MultiplayerModule value="false"/>
+    <Url value="https://www.nexusmods.com/mountandblade2bannerlord/users/19304654?tab=user+files"/>
+    <DependedModules>
+        <DependedModule Id="Bannerlord.Harmony" DependentVersion="v2.4.3"/>
+        <DependedModule Id="Bannerlord.ButterLib" DependentVersion="v2.11.1"/>
+        <DependedModule Id="Bannerlord.UIExtenderEx" DependentVersion="v3.0.3"/>
+        <DependedModule Id="Bannerlord.MBOptionScreen" DependentVersion="v5.13.1"/>
+        <DependedModule Id="BetterCore" DependentVersion="v1.0.0"/>
+        <DependedModule Id="Native" DependentVersion="v1.0.0"/>
+        <DependedModule Id="SandBoxCore" DependentVersion="v1.0.0"/>
+        <DependedModule Id="Sandbox" DependentVersion="v1.0.0"/>
+        <DependedModule Id="StoryMode" DependentVersion="v1.0.0"/>
+        <DependedModule Id="CustomBattle" DependentVersion="v1.0.0"/>
+    </DependedModules>
+    <DependedModuleMetadatas>
+        <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis"/>
+        <DependedModuleMetadata id="Bannerlord.ButterLib" order="LoadBeforeThis"/>
+        <DependedModuleMetadata id="Bannerlord.UIExtenderEx" order="LoadBeforeThis"/>
+        <DependedModuleMetadata id="Bannerlord.MBOptionScreen" order="LoadBeforeThis"/>
+        <DependedModuleMetadata id="BetterCore" order="LoadBeforeThis"/>
+        <DependedModuleMetadata id="Native" order="LoadBeforeThis"/>
+        <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis"/>
+        <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis"/>
+        <DependedModuleMetadata id="StoryMode" order="LoadBeforeThis"/>
+        <DependedModuleMetadata id="CustomBattle" order="LoadBeforeThis"/>
+    </DependedModuleMetadatas>
+    <SubModules>
+        <SubModule>
+            <Name value="WarAndAiTweaks"/>
+            <DLLName value="WarAndAiTweaks.dll"/>
+            <SubModuleClassType value="WarAndAiTweaks.WarAndAiTweaks"/>
+            <Tags>
+                <Tag key="DedicatedServerType" value="none"/>
+                <Tag key="IsNoRenderModeElement" value="false"/>
+            </Tags>
+        </SubModule>
+    </SubModules>
+    <Xmls>
+    </Xmls>
 </Module>
